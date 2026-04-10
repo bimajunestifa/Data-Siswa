@@ -43,10 +43,21 @@
                 </div>
 
                 <div class="p-8 sm:p-10 lg:p-12" style="background: #ffffff;">
-                    <div class="mb-8">
-                        <h2 class="text-3xl font-semibold" style="color: #1a2e1b;">Masuk ke akun Anda</h2>
-                        <p class="mt-3 text-sm" style="color: #7a8f7b;">Gunakan email dan password yang terdaftar untuk melanjutkan.</p>
+                
+                <!-- HEADER LOGIN (SUDAH RAPI) -->
+                <div class="mb-8">
+                    <div class="flex items-center gap-3">
+                        <img src="/images/Foto.png" alt="Logo" class="h-10 w-10 object-contain">
+
+                        <h2 class="text-3xl font-semibold" style="color: #1a2e1b;">
+                            Masuk ke akun Anda
+                        </h2>
                     </div>
+
+                    <p class="mt-3 text-sm" style="color: #7a8f7b;">
+                        Gunakan email dan password yang terdaftar untuk melanjutkan.
+                    </p>
+                </div>
 
                     <x-auth-session-status
                         class="mb-6 rounded-2xl p-4 text-sm"
